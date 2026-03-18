@@ -1,0 +1,14 @@
+[
+null,
+{"id":1,"expanded":true,"name":"MAP001","order":1,"parentId":0,"scrollX":2714.4,"scrollY":1683.6},
+{"id":2,"expanded":false,"name":"渔村","order":3,"parentId":0,"scrollX":2278,"scrollY":1397},
+{"id":3,"expanded":false,"name":"大城市","order":4,"parentId":0,"scrollX":1708.5,"scrollY":1047.75},
+{"id":4,"expanded":false,"name":"魔王城 1F","order":5,"parentId":0,"scrollX":2278,"scrollY":1397},
+{"id":5,"expanded":false,"name":"遗迹","order":6,"parentId":0,"scrollX":2278,"scrollY":1397},
+{"id":6,"expanded":false,"name":"森林","order":7,"parentId":0,"scrollX":2278,"scrollY":1397},
+{"id":7,"expanded":false,"name":"要塞","order":8,"parentId":0,"scrollX":2278,"scrollY":1397},
+{"id":8,"expanded":false,"name":"游牧民营地","order":9,"parentId":0,"scrollX":2278,"scrollY":1397},
+{"id":9,"expanded":false,"name":"普通小镇","order":10,"parentId":0,"scrollX":1708.5,"scrollY":1047.75},
+{"id":10,"expanded":false,"name":"森林小镇","order":11,"parentId":0,"scrollX":1708.5,"scrollY":1047.75},
+{"id":11,"expanded":false,"name":"废墟","order":2,"parentId":1,"scrollX":1708.5,"scrollY":1047.75}
+]
